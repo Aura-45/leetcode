@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0460-lfu-cache](https://github.com/Aura-45/leetcode/tree/master/0460-lfu-cache) |
 | [0622-design-circular-queue](https://github.com/Aura-45/leetcode/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/Aura-45/leetcode/tree/master/0707-design-linked-list) |
+| [0725-split-linked-list-in-parts](https://github.com/Aura-45/leetcode/tree/master/0725-split-linked-list-in-parts) |
 | [0817-linked-list-components](https://github.com/Aura-45/leetcode/tree/master/0817-linked-list-components) |
 | [0876-middle-of-the-linked-list](https://github.com/Aura-45/leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Hash Table
