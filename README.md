@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/Aura-45/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Aura-45/leetcode/tree/master/1019-next-greater-node-in-linked-list) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Aura-45/leetcode/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
+| [1206-design-skiplist](https://github.com/Aura-45/leetcode/tree/master/1206-design-skiplist) |
 ## Hash Table
 |  |
 | ------- |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/Aura-45/leetcode/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/Aura-45/leetcode/tree/master/0707-design-linked-list) |
 | [0895-maximum-frequency-stack](https://github.com/Aura-45/leetcode/tree/master/0895-maximum-frequency-stack) |
+| [1206-design-skiplist](https://github.com/Aura-45/leetcode/tree/master/1206-design-skiplist) |
 ## Stack
 |  |
 | ------- |
