@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/Aura-45/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Aura-45/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/Aura-45/leetcode/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
+| [3031-minimum-time-to-revert-word-to-initial-state-ii](https://github.com/Aura-45/leetcode/tree/master/3031-minimum-time-to-revert-word-to-initial-state-ii) |
 ## Queue
 |  |
 | ------- |
@@ -488,12 +489,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/Aura-45/leetcode/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
+| [3031-minimum-time-to-revert-word-to-initial-state-ii](https://github.com/Aura-45/leetcode/tree/master/3031-minimum-time-to-revert-word-to-initial-state-ii) |
 ## String Matching
 |  |
 | ------- |
 | [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/Aura-45/leetcode/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
+| [3031-minimum-time-to-revert-word-to-initial-state-ii](https://github.com/Aura-45/leetcode/tree/master/3031-minimum-time-to-revert-word-to-initial-state-ii) |
 ## Hash Function
 |  |
 | ------- |
 | [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/Aura-45/leetcode/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
+| [3031-minimum-time-to-revert-word-to-initial-state-ii](https://github.com/Aura-45/leetcode/tree/master/3031-minimum-time-to-revert-word-to-initial-state-ii) |
 <!---LeetCode Topics End-->
