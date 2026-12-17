@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/Aura-45/leetcode/tree/master/0035-search-insert-position) |
 | [0047-permutations-ii](https://github.com/Aura-45/leetcode/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/Aura-45/leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Aura-45/leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Aura-45/leetcode/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Aura-45/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Aura-45/leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Aura-45/leetcode/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/Aura-45/leetcode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/Aura-45/leetcode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Aura-45/leetcode/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Aura-45/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Aura-45/leetcode/tree/master/0048-rotate-image) |
 | [0542-01-matrix](https://github.com/Aura-45/leetcode/tree/master/0542-01-matrix) |
 | [0566-reshape-the-matrix](https://github.com/Aura-45/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0794-valid-tic-tac-toe-state](https://github.com/Aura-45/leetcode/tree/master/0794-valid-tic-tac-toe-state) |
