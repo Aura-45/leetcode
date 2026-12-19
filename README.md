@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/Aura-45/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0622-design-circular-queue](https://github.com/Aura-45/leetcode/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aura-45/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0636-exclusive-time-of-functions](https://github.com/Aura-45/leetcode/tree/master/0636-exclusive-time-of-functions) |
 | [0641-design-circular-deque](https://github.com/Aura-45/leetcode/tree/master/0641-design-circular-deque) |
 | [0704-binary-search](https://github.com/Aura-45/leetcode/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/Aura-45/leetcode/tree/master/0735-asteroid-collision) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/Aura-45/leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/Aura-45/leetcode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Aura-45/leetcode/tree/master/0496-next-greater-element-i) |
+| [0636-exclusive-time-of-functions](https://github.com/Aura-45/leetcode/tree/master/0636-exclusive-time-of-functions) |
 | [0726-number-of-atoms](https://github.com/Aura-45/leetcode/tree/master/0726-number-of-atoms) |
 | [0735-asteroid-collision](https://github.com/Aura-45/leetcode/tree/master/0735-asteroid-collision) |
 | [0895-maximum-frequency-stack](https://github.com/Aura-45/leetcode/tree/master/0895-maximum-frequency-stack) |
