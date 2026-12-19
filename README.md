@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Aura-45/leetcode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Aura-45/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aura-45/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0726-number-of-atoms](https://github.com/Aura-45/leetcode/tree/master/0726-number-of-atoms) |
 | [0899-orderly-queue](https://github.com/Aura-45/leetcode/tree/master/0899-orderly-queue) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Aura-45/leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aura-45/leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Aura-45/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0460-lfu-cache](https://github.com/Aura-45/leetcode/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/Aura-45/leetcode/tree/master/0496-next-greater-element-i) |
+| [0726-number-of-atoms](https://github.com/Aura-45/leetcode/tree/master/0726-number-of-atoms) |
 | [0817-linked-list-components](https://github.com/Aura-45/leetcode/tree/master/0817-linked-list-components) |
 | [0895-maximum-frequency-stack](https://github.com/Aura-45/leetcode/tree/master/0895-maximum-frequency-stack) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Aura-45/leetcode/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/Aura-45/leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/Aura-45/leetcode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Aura-45/leetcode/tree/master/0496-next-greater-element-i) |
+| [0726-number-of-atoms](https://github.com/Aura-45/leetcode/tree/master/0726-number-of-atoms) |
 | [0735-asteroid-collision](https://github.com/Aura-45/leetcode/tree/master/0735-asteroid-collision) |
 | [0895-maximum-frequency-stack](https://github.com/Aura-45/leetcode/tree/master/0895-maximum-frequency-stack) |
 | [0901-online-stock-span](https://github.com/Aura-45/leetcode/tree/master/0901-online-stock-span) |
@@ -245,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/Aura-45/leetcode/tree/master/0402-remove-k-digits) |
 | [0556-next-greater-element-iii](https://github.com/Aura-45/leetcode/tree/master/0556-next-greater-element-iii) |
 | [0649-dota2-senate](https://github.com/Aura-45/leetcode/tree/master/0649-dota2-senate) |
+| [0726-number-of-atoms](https://github.com/Aura-45/leetcode/tree/master/0726-number-of-atoms) |
 | [0899-orderly-queue](https://github.com/Aura-45/leetcode/tree/master/0899-orderly-queue) |
 | [0917-reverse-only-letters](https://github.com/Aura-45/leetcode/tree/master/0917-reverse-only-letters) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/Aura-45/leetcode/tree/master/1003-check-if-word-is-valid-after-substitutions) |
