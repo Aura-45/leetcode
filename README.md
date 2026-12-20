@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Aura-45/leetcode/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Aura-45/leetcode/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Aura-45/leetcode/tree/master/0120-triangle) |
+| [0130-surrounded-regions](https://github.com/Aura-45/leetcode/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/Aura-45/leetcode/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Aura-45/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Aura-45/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -357,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Aura-45/leetcode/tree/master/0048-rotate-image) |
+| [0130-surrounded-regions](https://github.com/Aura-45/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aura-45/leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Aura-45/leetcode/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/Aura-45/leetcode/tree/master/0542-01-matrix) |
@@ -476,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Aura-45/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aura-45/leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Aura-45/leetcode/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/Aura-45/leetcode/tree/master/0542-01-matrix) |
@@ -490,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Aura-45/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aura-45/leetcode/tree/master/0200-number-of-islands) |
 | [0337-house-robber-iii](https://github.com/Aura-45/leetcode/tree/master/0337-house-robber-iii) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Aura-45/leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
@@ -577,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Aura-45/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aura-45/leetcode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Aura-45/leetcode/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->
