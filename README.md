@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/Aura-45/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0794-valid-tic-tac-toe-state](https://github.com/Aura-45/leetcode/tree/master/0794-valid-tic-tac-toe-state) |
 | [0817-linked-list-components](https://github.com/Aura-45/leetcode/tree/master/0817-linked-list-components) |
+| [0827-making-a-large-island](https://github.com/Aura-45/leetcode/tree/master/0827-making-a-large-island) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Aura-45/leetcode/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0885-spiral-matrix-iii](https://github.com/Aura-45/leetcode/tree/master/0885-spiral-matrix-iii) |
 | [0946-validate-stack-sequences](https://github.com/Aura-45/leetcode/tree/master/0946-validate-stack-sequences) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/Aura-45/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Aura-45/leetcode/tree/master/0733-flood-fill) |
 | [0794-valid-tic-tac-toe-state](https://github.com/Aura-45/leetcode/tree/master/0794-valid-tic-tac-toe-state) |
+| [0827-making-a-large-island](https://github.com/Aura-45/leetcode/tree/master/0827-making-a-large-island) |
 | [0885-spiral-matrix-iii](https://github.com/Aura-45/leetcode/tree/master/0885-spiral-matrix-iii) |
 | [1020-number-of-enclaves](https://github.com/Aura-45/leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Aura-45/leetcode/tree/master/1254-number-of-closed-islands) |
@@ -493,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/Aura-45/leetcode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Aura-45/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Aura-45/leetcode/tree/master/0733-flood-fill) |
+| [0827-making-a-large-island](https://github.com/Aura-45/leetcode/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/Aura-45/leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Aura-45/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1905-count-sub-islands](https://github.com/Aura-45/leetcode/tree/master/1905-count-sub-islands) |
@@ -513,6 +516,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Aura-45/leetcode/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/Aura-45/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Aura-45/leetcode/tree/master/0733-flood-fill) |
+| [0827-making-a-large-island](https://github.com/Aura-45/leetcode/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/Aura-45/leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Aura-45/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1367-linked-list-in-binary-tree](https://github.com/Aura-45/leetcode/tree/master/1367-linked-list-in-binary-tree) |
@@ -600,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Aura-45/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aura-45/leetcode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Aura-45/leetcode/tree/master/0695-max-area-of-island) |
+| [0827-making-a-large-island](https://github.com/Aura-45/leetcode/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/Aura-45/leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Aura-45/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1905-count-sub-islands](https://github.com/Aura-45/leetcode/tree/master/1905-count-sub-islands) |
