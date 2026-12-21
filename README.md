@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0456-132-pattern](https://github.com/Aura-45/leetcode/tree/master/0456-132-pattern) |
 | [0463-island-perimeter](https://github.com/Aura-45/leetcode/tree/master/0463-island-perimeter) |
 | [0496-next-greater-element-i](https://github.com/Aura-45/leetcode/tree/master/0496-next-greater-element-i) |
+| [0529-minesweeper](https://github.com/Aura-45/leetcode/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/Aura-45/leetcode/tree/master/0542-01-matrix) |
 | [0566-reshape-the-matrix](https://github.com/Aura-45/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0622-design-circular-queue](https://github.com/Aura-45/leetcode/tree/master/0622-design-circular-queue) |
@@ -367,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Aura-45/leetcode/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Aura-45/leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/Aura-45/leetcode/tree/master/0463-island-perimeter) |
+| [0529-minesweeper](https://github.com/Aura-45/leetcode/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/Aura-45/leetcode/tree/master/0542-01-matrix) |
 | [0566-reshape-the-matrix](https://github.com/Aura-45/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0695-max-area-of-island](https://github.com/Aura-45/leetcode/tree/master/0695-max-area-of-island) |
@@ -492,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Aura-45/leetcode/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Aura-45/leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/Aura-45/leetcode/tree/master/0463-island-perimeter) |
+| [0529-minesweeper](https://github.com/Aura-45/leetcode/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/Aura-45/leetcode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Aura-45/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Aura-45/leetcode/tree/master/0733-flood-fill) |
@@ -514,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/Aura-45/leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Aura-45/leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0463-island-perimeter](https://github.com/Aura-45/leetcode/tree/master/0463-island-perimeter) |
+| [0529-minesweeper](https://github.com/Aura-45/leetcode/tree/master/0529-minesweeper) |
 | [0695-max-area-of-island](https://github.com/Aura-45/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Aura-45/leetcode/tree/master/0733-flood-fill) |
 | [0827-making-a-large-island](https://github.com/Aura-45/leetcode/tree/master/0827-making-a-large-island) |
