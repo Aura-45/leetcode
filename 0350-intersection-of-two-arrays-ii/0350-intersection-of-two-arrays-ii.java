@@ -1,28 +1,26 @@
-import java.util.*;
-
 class Solution {
     public int[] intersect(int[] nums1, int[] nums2) {
-
-        HashMap<Integer, Integer> map = new HashMap<>();
-        ArrayList<Integer> result = new ArrayList<>();
-        for (int num : nums1) {
-            map.put(num, map.getOrDefault(num, 0) + 1);
-        }
-        for (int num : nums2) {
-            if (map.getOrDefault(num, 0) > 0) {
-
-                result.add(num);
-
-                map.put(num, map.get(num) - 1);
+        int l1 = nums1.length;
+        int l2 = nums2.length;
+        int i = 0, j = 0, k = 0;
+        Arrays.sort(nums1);
+        Arrays.sort(nums2);
+        while( i < l1 && j < l2)
+        {
+            if(nums1[i] < nums2[j])
+            {
+                i++;
+            }
+            else if(nums1[i] > nums2[j])
+            {
+                j++;
+            }
+            else
+            {
+                nums1[k++] = nums1[i++];
+                j++;
             }
         }
-
-        int[] ans = new int[result.size()];
-
-        for (int i = 0; i < result.size(); i++) {
-            ans[i] = result.get(i);
-        }
-
-        return ans;
+        return Arrays.copyOfRange(nums1,0,k);
     }
 }
