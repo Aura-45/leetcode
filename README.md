@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/Aura-45/leetcode/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1696-jump-game-vi](https://github.com/Aura-45/leetcode/tree/master/1696-jump-game-vi) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Aura-45/leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1765-map-of-highest-peak](https://github.com/Aura-45/leetcode/tree/master/1765-map-of-highest-peak) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Aura-45/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1905-count-sub-islands](https://github.com/Aura-45/leetcode/tree/master/1905-count-sub-islands) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Aura-45/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/Aura-45/leetcode/tree/master/1020-number-of-enclaves) |
 | [1162-as-far-from-land-as-possible](https://github.com/Aura-45/leetcode/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/Aura-45/leetcode/tree/master/1254-number-of-closed-islands) |
+| [1765-map-of-highest-peak](https://github.com/Aura-45/leetcode/tree/master/1765-map-of-highest-peak) |
 | [1905-count-sub-islands](https://github.com/Aura-45/leetcode/tree/master/1905-count-sub-islands) |
 | [2326-spiral-matrix-iv](https://github.com/Aura-45/leetcode/tree/master/2326-spiral-matrix-iv) |
 ## Simulation
@@ -521,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/Aura-45/leetcode/tree/master/1020-number-of-enclaves) |
 | [1162-as-far-from-land-as-possible](https://github.com/Aura-45/leetcode/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/Aura-45/leetcode/tree/master/1254-number-of-closed-islands) |
+| [1765-map-of-highest-peak](https://github.com/Aura-45/leetcode/tree/master/1765-map-of-highest-peak) |
 | [1905-count-sub-islands](https://github.com/Aura-45/leetcode/tree/master/1905-count-sub-islands) |
 ## Tree
 |  |
