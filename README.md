@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Aura-45/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Aura-45/leetcode/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Aura-45/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0399-evaluate-division](https://github.com/Aura-45/leetcode/tree/master/0399-evaluate-division) |
 | [0414-third-maximum-number](https://github.com/Aura-45/leetcode/tree/master/0414-third-maximum-number) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Aura-45/leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Aura-45/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/Aura-45/leetcode/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0387-first-unique-character-in-a-string](https://github.com/Aura-45/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/Aura-45/leetcode/tree/master/0394-decode-string) |
+| [0399-evaluate-division](https://github.com/Aura-45/leetcode/tree/master/0399-evaluate-division) |
 | [0402-remove-k-digits](https://github.com/Aura-45/leetcode/tree/master/0402-remove-k-digits) |
 | [0556-next-greater-element-iii](https://github.com/Aura-45/leetcode/tree/master/0556-next-greater-element-iii) |
 | [0649-dota2-senate](https://github.com/Aura-45/leetcode/tree/master/0649-dota2-senate) |
@@ -527,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/Aura-45/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aura-45/leetcode/tree/master/0200-number-of-islands) |
+| [0399-evaluate-division](https://github.com/Aura-45/leetcode/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Aura-45/leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/Aura-45/leetcode/tree/master/0463-island-perimeter) |
 | [0529-minesweeper](https://github.com/Aura-45/leetcode/tree/master/0529-minesweeper) |
@@ -560,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Aura-45/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aura-45/leetcode/tree/master/0200-number-of-islands) |
 | [0337-house-robber-iii](https://github.com/Aura-45/leetcode/tree/master/0337-house-robber-iii) |
+| [0399-evaluate-division](https://github.com/Aura-45/leetcode/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Aura-45/leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Aura-45/leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0463-island-perimeter](https://github.com/Aura-45/leetcode/tree/master/0463-island-perimeter) |
@@ -613,6 +617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/Aura-45/leetcode/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/Aura-45/leetcode/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Aura-45/leetcode/tree/master/0684-redundant-connection) |
 | [0841-keys-and-rooms](https://github.com/Aura-45/leetcode/tree/master/0841-keys-and-rooms) |
@@ -665,6 +670,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Aura-45/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Aura-45/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aura-45/leetcode/tree/master/0200-number-of-islands) |
+| [0399-evaluate-division](https://github.com/Aura-45/leetcode/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/Aura-45/leetcode/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Aura-45/leetcode/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Aura-45/leetcode/tree/master/0695-max-area-of-island) |
@@ -685,4 +691,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aura-45/leetcode/tree/master/0169-majority-element) |
+## Shortest Path
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/Aura-45/leetcode/tree/master/0399-evaluate-division) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/Aura-45/leetcode/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/Aura-45/leetcode/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
