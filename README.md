@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0047-permutations-ii](https://github.com/Aura-45/leetcode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Aura-45/leetcode/tree/master/0078-subsets) |
+| [0126-word-ladder-ii](https://github.com/Aura-45/leetcode/tree/master/0126-word-ladder-ii) |
 | [0494-target-sum](https://github.com/Aura-45/leetcode/tree/master/0494-target-sum) |
 ## Linked List
 |  |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aura-45/leetcode/tree/master/0001-two-sum) |
+| [0126-word-ladder-ii](https://github.com/Aura-45/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aura-45/leetcode/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/Aura-45/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Aura-45/leetcode/tree/master/0133-clone-graph) |
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Aura-45/leetcode/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/Aura-45/leetcode/tree/master/0071-simplify-path) |
+| [0126-word-ladder-ii](https://github.com/Aura-45/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aura-45/leetcode/tree/master/0127-word-ladder) |
 | [0224-basic-calculator](https://github.com/Aura-45/leetcode/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Aura-45/leetcode/tree/master/0227-basic-calculator-ii) |
@@ -579,6 +582,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/Aura-45/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aura-45/leetcode/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Aura-45/leetcode/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Aura-45/leetcode/tree/master/0133-clone-graph) |
@@ -865,5 +869,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/Aura-45/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aura-45/leetcode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
