@@ -225,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aura-45/leetcode/tree/master/0001-two-sum) |
+| [0127-word-ladder](https://github.com/Aura-45/leetcode/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/Aura-45/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Aura-45/leetcode/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/Aura-45/leetcode/tree/master/0138-copy-list-with-random-pointer) |
@@ -320,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Aura-45/leetcode/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/Aura-45/leetcode/tree/master/0071-simplify-path) |
+| [0127-word-ladder](https://github.com/Aura-45/leetcode/tree/master/0127-word-ladder) |
 | [0224-basic-calculator](https://github.com/Aura-45/leetcode/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Aura-45/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/Aura-45/leetcode/tree/master/0242-valid-anagram) |
@@ -577,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/Aura-45/leetcode/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Aura-45/leetcode/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Aura-45/leetcode/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/Aura-45/leetcode/tree/master/0200-number-of-islands) |
@@ -859,4 +862,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/Aura-45/leetcode/tree/master/0802-find-eventual-safe-states) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Aura-45/leetcode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
