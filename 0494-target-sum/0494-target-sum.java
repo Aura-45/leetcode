@@ -1,18 +1,30 @@
 class Solution {
-    static int count=0;
     public int findTargetSumWays(int[] nums, int target) {
-        count=0;
-        solve(nums,target,0,0);
-        return count;
+
+        int n = nums.length;
+
+        Integer[][] dp = new Integer[n][2001];
+
+        return solve(nums, target, 0, 0, dp);
     }
-    public static void solve(int nums[],int target,int i,int sum){
-        if(i==nums.length){
-            if(sum==target){
-            count++;
+
+    public int solve(int[] nums, int target, int i,
+                     int sum, Integer[][] dp) {
+
+        if (i == nums.length) {
+            return sum == target ? 1 : 0;
         }
-            return;
+
+        if (dp[i][sum + 1000] != null) {
+            return dp[i][sum + 1000];
         }
-        solve(nums,target,i+1,sum-nums[i]);
-        solve(nums,target,i+1,sum+nums[i]);
+
+        int minus = solve(nums, target, i + 1,
+                          sum - nums[i], dp);
+
+        int plus = solve(nums, target, i + 1,
+                         sum + nums[i], dp);
+
+        return dp[i][sum + 1000] = minus + plus;
     }
 }
