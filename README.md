@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/Aura-45/leetcode/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0456-132-pattern](https://github.com/Aura-45/leetcode/tree/master/0456-132-pattern) |
 | [0463-island-perimeter](https://github.com/Aura-45/leetcode/tree/master/0463-island-perimeter) |
+| [0494-target-sum](https://github.com/Aura-45/leetcode/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Aura-45/leetcode/tree/master/0496-next-greater-element-i) |
 | [0529-minesweeper](https://github.com/Aura-45/leetcode/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/Aura-45/leetcode/tree/master/0542-01-matrix) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0047-permutations-ii](https://github.com/Aura-45/leetcode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Aura-45/leetcode/tree/master/0078-subsets) |
+| [0494-target-sum](https://github.com/Aura-45/leetcode/tree/master/0494-target-sum) |
 ## Linked List
 |  |
 | ------- |
@@ -516,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Aura-45/leetcode/tree/master/0120-triangle) |
 | [0337-house-robber-iii](https://github.com/Aura-45/leetcode/tree/master/0337-house-robber-iii) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/Aura-45/leetcode/tree/master/0446-arithmetic-slices-ii-subsequence) |
+| [0494-target-sum](https://github.com/Aura-45/leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Aura-45/leetcode/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/Aura-45/leetcode/tree/master/0542-01-matrix) |
 | [0746-min-cost-climbing-stairs](https://github.com/Aura-45/leetcode/tree/master/0746-min-cost-climbing-stairs) |
@@ -818,4 +821,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Aura-45/leetcode/tree/master/0207-course-schedule) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Aura-45/leetcode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Aura-45/leetcode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
