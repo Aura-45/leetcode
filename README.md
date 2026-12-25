@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Aura-45/leetcode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Aura-45/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Aura-45/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0433-minimum-genetic-mutation](https://github.com/Aura-45/leetcode/tree/master/0433-minimum-genetic-mutation) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Aura-45/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0460-lfu-cache](https://github.com/Aura-45/leetcode/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/Aura-45/leetcode/tree/master/0496-next-greater-element-i) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/Aura-45/leetcode/tree/master/0394-decode-string) |
 | [0399-evaluate-division](https://github.com/Aura-45/leetcode/tree/master/0399-evaluate-division) |
 | [0402-remove-k-digits](https://github.com/Aura-45/leetcode/tree/master/0402-remove-k-digits) |
+| [0433-minimum-genetic-mutation](https://github.com/Aura-45/leetcode/tree/master/0433-minimum-genetic-mutation) |
 | [0556-next-greater-element-iii](https://github.com/Aura-45/leetcode/tree/master/0556-next-greater-element-iii) |
 | [0649-dota2-senate](https://github.com/Aura-45/leetcode/tree/master/0649-dota2-senate) |
 | [0721-accounts-merge](https://github.com/Aura-45/leetcode/tree/master/0721-accounts-merge) |
@@ -592,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Aura-45/leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0399-evaluate-division](https://github.com/Aura-45/leetcode/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Aura-45/leetcode/tree/master/0417-pacific-atlantic-water-flow) |
+| [0433-minimum-genetic-mutation](https://github.com/Aura-45/leetcode/tree/master/0433-minimum-genetic-mutation) |
 | [0463-island-perimeter](https://github.com/Aura-45/leetcode/tree/master/0463-island-perimeter) |
 | [0529-minesweeper](https://github.com/Aura-45/leetcode/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/Aura-45/leetcode/tree/master/0542-01-matrix) |
@@ -871,4 +874,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0126-word-ladder-ii](https://github.com/Aura-45/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aura-45/leetcode/tree/master/0127-word-ladder) |
+| [0433-minimum-genetic-mutation](https://github.com/Aura-45/leetcode/tree/master/0433-minimum-genetic-mutation) |
 <!---LeetCode Topics End-->
