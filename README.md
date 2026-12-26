@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0529-minesweeper](https://github.com/Aura-45/leetcode/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/Aura-45/leetcode/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/Aura-45/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0561-array-partition](https://github.com/Aura-45/leetcode/tree/master/0561-array-partition) |
 | [0566-reshape-the-matrix](https://github.com/Aura-45/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0622-design-circular-queue](https://github.com/Aura-45/leetcode/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aura-45/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Aura-45/leetcode/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Aura-45/leetcode/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Aura-45/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0561-array-partition](https://github.com/Aura-45/leetcode/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aura-45/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0721-accounts-merge](https://github.com/Aura-45/leetcode/tree/master/0721-accounts-merge) |
 | [0726-number-of-atoms](https://github.com/Aura-45/leetcode/tree/master/0726-number-of-atoms) |
@@ -796,6 +798,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Aura-45/leetcode/tree/master/0011-container-with-most-water) |
 | [0316-remove-duplicate-letters](https://github.com/Aura-45/leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/Aura-45/leetcode/tree/master/0402-remove-k-digits) |
+| [0561-array-partition](https://github.com/Aura-45/leetcode/tree/master/0561-array-partition) |
 | [0649-dota2-senate](https://github.com/Aura-45/leetcode/tree/master/0649-dota2-senate) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Aura-45/leetcode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2350-shortest-impossible-sequence-of-rolls](https://github.com/Aura-45/leetcode/tree/master/2350-shortest-impossible-sequence-of-rolls) |
@@ -937,4 +940,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/Aura-45/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aura-45/leetcode/tree/master/0127-word-ladder) |
 | [0433-minimum-genetic-mutation](https://github.com/Aura-45/leetcode/tree/master/0433-minimum-genetic-mutation) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/Aura-45/leetcode/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
