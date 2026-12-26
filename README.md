@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aura-45/leetcode/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Aura-45/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Aura-45/leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Aura-45/leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Aura-45/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Aura-45/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Aura-45/leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Aura-45/leetcode/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Aura-45/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
@@ -783,6 +785,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Aura-45/leetcode/tree/master/0011-container-with-most-water) |
 | [0316-remove-duplicate-letters](https://github.com/Aura-45/leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/Aura-45/leetcode/tree/master/0402-remove-k-digits) |
 | [0649-dota2-senate](https://github.com/Aura-45/leetcode/tree/master/0649-dota2-senate) |
