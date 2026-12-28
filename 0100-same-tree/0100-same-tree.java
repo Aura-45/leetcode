@@ -1,4 +1,3 @@
-
 class Solution {
     public boolean isSameTree(TreeNode p, TreeNode q) {
 
@@ -7,7 +6,7 @@ class Solution {
             return true;
         }
 
-        // Only one node is null
+        // One node is null
         if (p == null || q == null) {
             return false;
         }
@@ -17,7 +16,7 @@ class Solution {
             return false;
         }
 
-        // Compare left and right subtrees
+        // Check left and right subtree
         return isSameTree(p.left, q.left) &&
                isSameTree(p.right, q.right);
     }
