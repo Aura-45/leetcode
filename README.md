@@ -247,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Aura-45/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aura-45/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/Aura-45/leetcode/tree/master/0076-minimum-window-substring) |
 | [0126-word-ladder-ii](https://github.com/Aura-45/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aura-45/leetcode/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/Aura-45/leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aura-45/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Aura-45/leetcode/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/Aura-45/leetcode/tree/master/0071-simplify-path) |
+| [0076-minimum-window-substring](https://github.com/Aura-45/leetcode/tree/master/0076-minimum-window-substring) |
 | [0126-word-ladder-ii](https://github.com/Aura-45/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aura-45/leetcode/tree/master/0127-word-ladder) |
 | [0224-basic-calculator](https://github.com/Aura-45/leetcode/tree/master/0224-basic-calculator) |
@@ -596,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aura-45/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/Aura-45/leetcode/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/Aura-45/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/Aura-45/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Aura-45/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
