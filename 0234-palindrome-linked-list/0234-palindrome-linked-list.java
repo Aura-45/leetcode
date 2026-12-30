@@ -1,38 +1,30 @@
-/**
- * Definition for singly-linked list.
- * public class ListNode {
- *     int val;
- *     ListNode next;
- *     ListNode() {}
- *     ListNode(int val) { this.val = val; }
- *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
- * }
- */
+import java.util.*;
+
 class Solution {
     public boolean isPalindrome(ListNode head) {
-        if(head == null || head.next == null){
-            return true;
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        ListNode temp = head;
+
+        while (temp != null) {
+            list.add(temp.val);
+            temp = temp.next;
         }
-        ListNode slow = head, fast = head;
-        while(fast != null && fast.next != null){
-            slow = slow.next;
-            fast = fast.next.next;
-        }
-        ListNode prev = null, curr = slow;
-        while(curr != null){
-            ListNode next = curr.next;
-            curr.next = prev;
-            prev = curr;
-            curr = next;
-        }
-        ListNode first = head, second = prev;
-        while(second != null){
-            if(first.val != second.val){
+
+        int left = 0;
+        int right = list.size() - 1;
+
+        while (left < right) {
+
+            if (!list.get(left).equals(list.get(right))) {
                 return false;
             }
-            first = first.next;
-            second = second.next;
+
+            left++;
+            right--;
         }
+
         return true;
     }
 }
